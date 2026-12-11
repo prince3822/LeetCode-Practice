@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/prince3822/LeetCode-Practice/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prince3822/LeetCode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prince3822/LeetCode-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/prince3822/LeetCode-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prince3822/LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/prince3822/LeetCode-Practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prince3822/LeetCode-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/prince3822/LeetCode-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
