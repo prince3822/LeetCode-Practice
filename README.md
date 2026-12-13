@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/prince3822/LeetCode-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/prince3822/LeetCode-Practice/tree/master/2747-count-zero-request-servers) |
 | [2815-max-pair-sum-in-an-array](https://github.com/prince3822/LeetCode-Practice/tree/master/2815-max-pair-sum-in-an-array) |
+| [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/prince3822/LeetCode-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/prince3822/LeetCode-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3693-climbing-stairs-ii](https://github.com/prince3822/LeetCode-Practice/tree/master/3693-climbing-stairs-ii) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/prince3822/LeetCode-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/prince3822/LeetCode-Practice/tree/master/2747-count-zero-request-servers) |
 | [2815-max-pair-sum-in-an-array](https://github.com/prince3822/LeetCode-Practice/tree/master/2815-max-pair-sum-in-an-array) |
+| [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/prince3822/LeetCode-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3934-smallest-unique-subarray](https://github.com/prince3822/LeetCode-Practice/tree/master/3934-smallest-unique-subarray) |
 ## String
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0826-most-profit-assigning-work](https://github.com/prince3822/LeetCode-Practice/tree/master/0826-most-profit-assigning-work) |
 | [1201-ugly-number-iii](https://github.com/prince3822/LeetCode-Practice/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prince3822/LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3934-smallest-unique-subarray](https://github.com/prince3822/LeetCode-Practice/tree/master/3934-smallest-unique-subarray) |
 ## Divide and Conquer
 |  |
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/prince3822/LeetCode-Practice/tree/master/0069-sqrtx) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prince3822/LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/prince3822/LeetCode-Practice/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/prince3822/LeetCode-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/prince3822/LeetCode-Practice/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/prince3822/LeetCode-Practice/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -259,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/prince3822/LeetCode-Practice/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/prince3822/LeetCode-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/prince3822/LeetCode-Practice/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/prince3822/LeetCode-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -293,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/prince3822/LeetCode-Practice/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -301,10 +307,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/prince3822/LeetCode-Practice/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/prince3822/LeetCode-Practice/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
@@ -338,4 +346,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/prince3822/LeetCode-Practice/tree/master/2256-minimum-average-difference) |
+| [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
+## Counting
+|  |
+| ------- |
+| [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 <!---LeetCode Topics End-->
