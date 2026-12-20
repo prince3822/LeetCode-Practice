@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/prince3822/LeetCode-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prince3822/LeetCode-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/prince3822/LeetCode-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/prince3822/LeetCode-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/prince3822/LeetCode-Practice/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/prince3822/LeetCode-Practice/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2301-match-substring-after-replacement](https://github.com/prince3822/LeetCode-Practice/tree/master/2301-match-substring-after-replacement) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/prince3822/LeetCode-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/prince3822/LeetCode-Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/prince3822/LeetCode-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/prince3822/LeetCode-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/prince3822/LeetCode-Practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prince3822/LeetCode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -375,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/prince3822/LeetCode-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/prince3822/LeetCode-Practice/tree/master/2104-sum-of-subarray-ranges) |
 ## Li Chao Tree
 |  |
 | ------- |
