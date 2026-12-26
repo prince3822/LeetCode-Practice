@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prince3822/LeetCode-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2288-apply-discount-to-prices](https://github.com/prince3822/LeetCode-Practice/tree/master/2288-apply-discount-to-prices) |
 | [2301-match-substring-after-replacement](https://github.com/prince3822/LeetCode-Practice/tree/master/2301-match-substring-after-replacement) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/prince3822/LeetCode-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prince3822/LeetCode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prince3822/LeetCode-Practice/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/prince3822/LeetCode-Practice/tree/master/3983-subsequence-after-one-replacement) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/prince3822/LeetCode-Practice/tree/master/0069-sqrtx) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prince3822/LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/prince3822/LeetCode-Practice/tree/master/1201-ugly-number-iii) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/prince3822/LeetCode-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3312-sorted-gcd-pair-queries](https://github.com/prince3822/LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/prince3822/LeetCode-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/prince3822/LeetCode-Practice/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0826-most-profit-assigning-work](https://github.com/prince3822/LeetCode-Practice/tree/master/0826-most-profit-assigning-work) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/prince3822/LeetCode-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prince3822/LeetCode-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/prince3822/LeetCode-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/prince3822/LeetCode-Practice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prince3822/LeetCode-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/prince3822/LeetCode-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
