@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/prince3822/LeetCode-Practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/prince3822/LeetCode-Practice/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/prince3822/LeetCode-Practice/tree/master/0278-first-bad-version) |
 | [0826-most-profit-assigning-work](https://github.com/prince3822/LeetCode-Practice/tree/master/0826-most-profit-assigning-work) |
 | [1201-ugly-number-iii](https://github.com/prince3822/LeetCode-Practice/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prince3822/LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -394,4 +395,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prince3822/LeetCode-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prince3822/LeetCode-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
